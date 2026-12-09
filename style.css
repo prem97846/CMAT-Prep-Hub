@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.welcome {
+    background-color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.resources {
+    text-align: center;
+}
+
+.resources h2 {
+    margin-bottom: 20px;
+}
+
+.resource-card {
+    background-color: white;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+    flex: 1;
+    min-width: 220px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+} 
+
+
+
+.resource-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+
+footer {
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+.subjects {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.subjects h2 {
+    margin-bottom: 20px;
+}
+
+.subject-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.subject-card {
+    flex: 0 1 220px;
+    min-width: 220px;
+    background-color: white;
+    padding: 25px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow:0 3px 10px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease, box-sahdow 0.3s ease;
+    cursor: pointer;
+}
+
+.subject-card hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.subject-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+#quantitative,
+#reasoning,
+#language,
+#awareness,
+#innovation {
+    min-height: 350px;
+    padding: 40px 25px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    scroll-margin-top: 20px;
+}
+
+.subject-detail {
+    min-height: 350px;
+    padding: 40px 25px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.subject-detail h2 {
+    margin-bottom: 10px;
+}
+
+.subject-detail > p {
+    margin-bottom: 25px;
+}
+
+.resource-links {
+    text-align: left;
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+.resource-links li {
+    margin-bottom: 10px;
+}
+
+.resource-links a {
+    color: #243b64;
+    text-decoration: none;
+}
+
+.resource-card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #243b64;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+
+.resource-links a:hover {
+    text-decoration: underline;
+}
+
+.practice-area {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #f4f6fa;
+    border-radius: 12px;
+}
+
+.practice-area h2 {
+    margin-bottom: 15px;
+}
+
+.score-card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+.score-card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #243b64; 
+}
+
+.question-card {
+    background-color: white;
+    padding: 18px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 10px;
+    box-shadow:0 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+.question-card label {
+    display: block;
+    margin: 12px;
+    cursor: pointer;
+}
+
+.question-card button, #reset-practice {
+    padding: 10px 18px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #243b64;
+    color: white;
+    cursor: pointer;
+}
+
+.question-card button:hover, #reset-practice:hover {
+    background-color: #36598f;
+}
+
+#answer-feedback1, #answer-feedback2, #answer-feedback3, #answer-feedback4, #answer-feedback5 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+
+.question-card button, #lr-reset-practice {
+    padding: 10px 18px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #243b64;
+    color: white;
+    cursor: pointer;
+}
+
+.question-card button:hover, #lr-reset-practice:hover {
+    background-color: #36598f;
+}
+
+#lr-answer-feedback1, #lr-answer-feedback2, #lr-answer-feedback3, #lr-answer-feedback4, #lr-answer-feedback5 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+.question-card button, #language-reset-practice {
+    padding: 10px 18px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #243b64;
+    color: white;
+    cursor: pointer;
+}
+
+.question-card button:hover, #language-reset-practice:hover {
+    background-color: #36598f;
+}
+
+#language-answer-feedback1, #language-answer-feedback2, #language-answer-feedback3, #language-answer-feedback4, #language-answer-feedback5 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+
+
+.question-card button, #ga-reset-practice {
+    padding: 10px 18px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #243b64;
+    color: white;
+    cursor: pointer;
+}
+
+
+.question-card button:hover, #ga-reset-practice:hover {
+    background-color: #36598f;
+}
+
+#ga-answer-feedback1, #ga-answer-feedback2, #ga-answer-feedback3, #ga-answer-feedback4, #ga-answer-feedback5 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+
+.question-card button, #ie-reset-practice {
+    padding: 10px 18px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #243b64;
+    color: white;
+    cursor: pointer;
+}
+
+.question-card button:hover, #ie-reset-practice:hover {
+    background-color: #36598f;
+}
+
+
+#ie-answer-feedback1, #ie-answer-feedback2, #ie-answer-feedback3, #ie-answer-feedback4, #ie-answer-feedback5 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    .resource-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .resource-card {
+        width: 100%;
+        max-width: 450px;
+        box-sizing: border-box;
+    }
+
+    .practice-area {
+        padding: 20px 12px;
+    }
+
+    .question-card {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMAT Prep Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CMAT Prep Hub</h1>
+        <p>Your Learning Space for CMAT 2027</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Future MBA/MCA Aspirants!</h2>
+            <p>Prepare for CMAT with useful study materials, 
+                video lectures and practice resources</p>
+        </section>
+
+        <section class="subjects" id="subjects">
+            <h2>Explore CMAT Subjects</h2>
+
+            <section>
+                <div class="subject-container">
+
+                    <a href="#quantitative" class="subject-card">
+                        <h3>Quantitative Techniques</h3>
+                        <p>Learn mathematics and calculation techniques.</p>
+                    </a>
+
+                    <a href="#reasoning" class="subject-card">
+                        <h3>Logical Reasoning</h3>
+                        <p>Develop problem-solving and reasoning skills.</p>
+                    </a>
+
+                    <a href="#language" class="subject-card">
+                        <h3>Language Comprehension</h3>
+                        <p>Improve English and reading comprehension.</p>
+                    </a>
+
+                    <a href="#awareness" class="subject-card">
+                        <h3>General Awareness</h3>
+                        <p>Explore general knowledge and current affairs.</p>
+                    </a>
+
+                    <a href="#innovation" class="subject-card">
+                        <h3>Innovation & Entrepreneurship</h3>
+                        <p>Understand business and entrepreneurship concepts.</p>
+                    </a>
+                </div>
+            </section>
+
+            <section id="quantitative" class="subject-detail">
+                <h2>Quantitative Techniques</h2>
+                <p>Build your mathematical and data interpretation skills.</p>
+
+                <div class="resource-container">
+
+                    <div class="resource-card">
+                        <h3>Video Lectures</h3>
+                        <p>Topic-wise video lesons and explanations.</p>
+
+                        <ul class="resource-links">
+                            <li>
+                                <a 
+                                href="https://www.youtube.com/watch?v=xxorf_cKYsM&list=PLLtQdEJkug7sF3btK_VQMe_WziFb78rj_" target="blank" rel="noopener noreferrer"> Arithmetic</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/watch?v=-NcJceJZx6w&list=PLLtQdEJkug7sYfDBBxzIA5hSy0BLeVm-i" target="blank" rel="noopener noreferrer"> Number System</a>
+                            </li>
+                            
+                            <li>
+                                <a href="https://www.youtube.com/watch?v=5u1JU9ouPSI&list=PLLtQdEJkug7s7wALabWnGbjYchLRZMlFt" target="blank" rel="noopener noreferrer"> Algebra</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/watch?v=S_C_m_dMXC0&list=PLLtQdEJkug7vcE1JRuLZE3FUP5Geq-MGM" target="blank" rel="noopener norferrer"> Geometry & Mensuration</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Study Materials</h3>
+                        <p>Notes, formulas and revision PDFs.</p>
+
+                        <ul class="resource-links">
+                            <li>
+                                <a href="https://www.upsceducation.in/notes/quantitative-aptitude" target="blank" rel="noopener noreferrer">Chapter Wise Quantitative Notes</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.iucacademy.com/pdf-library/maths/quantitative-aptitude-advance-maths-english-notes" target="blank" rel="noopener noreferrer">Quantitative Aptitude PDF</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Practice Questions</h3>
+                        <p>MCQs with answers and explanations.</p>
+
+                        <a href="#qt-practice">Start Practising</a>
+                    </div>
+                </div>
+
+                <div id="qt-practice" class="practice-area">
+
+                    <h2>Quantitative Techniques Practice</h2>
+                    <p>Test your knowledge of basic arithmetic.</p>
+
+                    <div class="score-card">
+                        <h3>Your Score</h3>
+                        <p id="score">0 / 5</p>
+                    </div>
+
+                    <button type="button" id="reset-practice">Reset Practice</button>
+
+                    <div class="question-card">
+                        <h3>Question 1</h3>
+
+                        <p>What is 20% of 250?</p>
+
+                        <label> <input type="radio" name="answer1" value="25">25</label>
+
+                        <label> <input type="radio" name="answer1" value="50">50</label>
+
+                        <label> <input type="radio" name="answer1" value="75">75</label>
+
+                        <label> <input type="radio" name="answer1" value="100">100</label>
+
+                        <button type="button" id="check-answer1">Check Answer</button>
+                        <p id="answer-feedback1"></p>
+                    </div>
+
+                    <div class="question-card">
+                        <h3>Question 2</h3>
+
+                        <p>What is 15% of 200?</p>
+
+                        <label> <input type="radio" name="answer2" value="20">20</label>
+
+                        <label> <input type="radio" name="answer2" value="25">25</label>
+
+                        <label> <input type="radio" name="answer2" value="30">30</label>
+
+                        <label> <input type="radio" name="answer2" value="40">40</label>
+
+                        <button type="button" id="check-answer2">Check Answer</button>
+                        <p id="answer-feedback2"></p>
+                    </div>
+
+                    <div class="question-card">
+                        <h3>Question 3</h3>
+
+                        <p>What is 25% of 400?</p>
+
+                        <label> <input type="radio" name="answer3" value="50">50</label>
+
+                        <label> <input type="radio" name="answer3" value="75">75</label>
+
+                        <label> <input type="radio" name="answer3" value="100">100</label>
+
+                        <label> <input type="radio" name="answer3" value="125">125</label>
+
+                        <button type="button" id="check-answer3">Check Answer</button>
+                        <p id="answer-feedback3"></p>
+                    </div>
+
+                    <div class="question-card">
+                        <h3>Question 4</h3>
+
+                        <p>The ratio of boys to girls in a class is 3:2. If there are 30 students in total, how many are boys?</p>
+
+                        <label> <input type="radio" name="answer4" value="12">12</label>
+
+                        <label> <input type="radio" name="answer4" value="15">15</label>
+
+                        <label> <input type="radio" name="answer4" value="18">18</label>
+
+                        <label> <input type="radio" name="answer4" value="20">20</label>
+
+                        <button type="button" id="check-answer4">Check Answer</button>
+                        <p id="answer-feedback4"></p>
+                    </div>
+
+                    <div class="question-card">
+                        <h3>Question 5</h3>
+
+                        <p>What is the average of 10, 20, 30, 40 and 50?</p>
+
+                        <label> <input type="radio" name="answer5" value="25">25</label>
+
+                        <label> <input type="radio" name="answer5" value="30">30</label>
+
+                        <label> <input type="radio" name="answer5" value="35">35</label>
+
+                        <label> <input type="radio" name="answer5" value="40">40</label>
+
+                        <button type="button" id="check-answer5">Check Answer</button>
+                        <p id="answer-feedback5"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="reasoning">
+                <h2>Logical Reasoning</h2>
+                <p>Explore video lectures, study materials and practice questions for Logical Reasoning.</p>
+
+            <div class="resource-container">
+                
+                <div class="resource-card">
+                    <h3>Video Lectures</h3>
+                    <p>Learn Logical Reasoning concepts through video lectures.</p>
+                        <ul class="resource-links">
+                        <li>
+                            <a href="https://www.youtube.com/watch?v=naePIowstMU" target="blank">J.K. Shah Classes - Logical Reasoning</a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.youtube.com/watch?v=ckpplQNxPh4" target="blank">Simplilearn - Logical Reasoning</a>
+                        </li>
+                            
+                        <li>
+                            <a href="https://edurev.in/cat-exam/videos/logical-reasoning-lr-data-interpretation-di-3380" target="blank">EduRev- Topic-wise Video Lessons</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Study Materials</h3>
+                    <p>Access Notes and explanations for important topics.</p>
+
+                    <ul class="resource-links">
+                        <li>
+                            <a href="https://www.indiabix.com/logical-reasoning/" target="blank">IndiaBix - Logical Reasoning Practice & Explanations</a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.geeksforgeeks.org/aptitude/logical-reasoning/" target="blank">GeeksforGeeks - Logical Reasoning</a>
+                        </li>
+                    </ul>
+                </div>
+            
+
+                <div class="resource-card">
+                    <h3>Practice Questions</h3>
+                    <p>Test your understanding with interactive exercises.</p>
+                    <a href="#lr-practice">Start Practising</a>
+                </div>
+
+                <div class="practice-area" id="lr-practice">
+                    <h2>Logical Reasoning Practice</h2>
+
+                    <p>Test your understanding with these five questions</p>
+
+                    <div class="score-card">
+                        <h3>Your Score</h3>
+                        <p id="lr-score">0 / 5</p>
+                    </div>
+
+                    <button id="lr-reset-practice">Reset Practice</button>
+
+                    <div class="question-card">
+
+                        <h3>Question 1: Number Series</h3>
+
+                        <p>Find the missing number in the following series:</p>
+                        
+                        <p>2, 6, 12, 20, 30, ?</p>
+                        
+                        <label> <input type="radio" name="lr-answer1" value="36">36</label>
+
+                        <label> <input type="radio" name="lr-answer1" value="40">40</label>
+
+                        <label> <input type="radio" name="lr-answer1" value="42">42</label>
+
+                        <label> <input type="radio" name="lr-answer1" value="44">44</label>
+
+                        <button id="lr-check-answer1">Check Answer</button>
+
+                        <p id="lr-answer-feedback1"></p>
+                    </div>
+
+                    <div class="question-card">
+
+                        <h3>Question 2: Coding & Decoding</h3>
+
+                        <p>If CAT is coded as DBU, how will DOG be coded using the same pattern?</p>
+
+                        <label><input type="radio" name="lr-answer2" value="EPH">EPH</label>
+
+                        <label><input type="radio" name="lr-answer2" value="EOG">EOG</label>
+
+                        <label><input type="radio" name="lr-answer2" value="FPH">FPH</label>
+
+                        <label><input type="radio" name="lr-answer2" value="EPG">EPG</label>
+
+                        <button id="lr-check-answer2">Check Answer</button>
+
+                        <p id="lr-answer-feedback2"></p>
+                    </div>
+
+                    <div class="question-card">
+
+                        <h3>Question 3: Blood Relations</h3>
+
+                        <p>A is the father of B. B is the sister of C. How is A related to C?</p>
+
+                        <label><input type="radio" name="lr-answer3" value="Uncle">Uncle</label>
+
+                        <label><input type="radio" name="lr-answer3" value="Father">Father</label>
+
+                        <label><input type="radio" name="lr-answer3" value="Brother">Brother</label>
+
+                        <label><input type="radio" name="lr-answer3" value="Grandfather">Grandfather</label>
+
+                        <button id="lr-check-answer3">Check Answer</button>
+
+                        <p id="lr-answer-feedback3"></p>
+                    </div>
+
+                    <div class="question-card">
+
+                        <h3>Question 4: Direction Sense</h3>
+
+                        <p>Rahul walks 5 km north, then  turns right and walks 3 km. In which direction is he from his starting point?</p>
+
+                        <label><input type="radio" name="lr-answer4" value="North">North</label>
+
+                        <label><input type="radio" name="lr-answer4" value="East">East</label>
+
+                        <label><input type="radio" name="lr-answer4" value="North-East">North-East</label>
+
+                        <label><input type="radio" name="lr-answer4" value="South-East">South-East</label>
+
+                        <button id="lr-check-answer4">Check Answer</button>
+
+                        <p id="lr-answer-feedback4"></p>
+                    </div>
+
+                    <div class="question-card">
+
+                        <h3>Question 5: Seating Arrangement</h3>
+
+                        <p>A, B and C are sitting in a row. A is to the left of B, C is to the right of B. Who is sitting in the middle?</p>
+
+                        <label><input type="radio" name="lr-answer5" value="A">A</label>
+
+                        <label><input type="radio" name="lr-answer5" value="B">B</label>
+
+                        <label><input type="radio" name="lr-answer5" value="C">C</label>
+
+                        <label><input type="radio" name="lr-answer5" value="Cannot be determined">Cannot be determined</label>
+
+                        <button id="lr-check-answer5">Check Answer</button>
+
+                        <p id="lr-answer-feedback5"></p>
+                    </div>
+                </div>
+            </div>
+            </section>
+
+            <section id="language">
+                <h2>Language Comprehension</h2>
+                <p>Explore video lectures, study materials and practice questions for Language Comprehension.</p>
+
+                <div class="resource-container">
+
+                    <div class="resource-card">
+                        <h3>Video Lectures</h3>
+                        <p>Watch lessons to improve reading comprehension, vocabulary and grammar</p>
+
+                        <ul class="resource-links">
+                            
+                            <li>
+                                <a href="https://www.youtube.com/results?search_query=CMAT+language+comprehension+preparation" target="_blank">CMAT Language Comprehension - Video Lessons</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/results?search_query=reading+comprehension+practice+and+strategies" target="_blank">Reading Comprehension Strategies</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/results?search_query=English+grammar+and+vocabulary+for+competitive+exams" target="_blank">English Grammar and Vocabulary</a>
+                            </li>
+                        
+                        </ul>
+                    </div>
+                    
+                    <div class="resource-card">
+                        <h3>Study Materials</h3>
+                        <p>Explore reading passages, vocabulary notes and grammar resources.</p>
+
+                        <ul class="resource-links">
+
+                            <li>
+                                <a href="https://www.indiabix.com/verbal-ability/" target="_blank">IndiaBix - Verbal Ability</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.geeksforgeeks.org/english-grammar/" target="_blank">GeeksforGeeks - English Grammar</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.englishclub.com/reading/" target="_blank">EnglishClub - Reading Practice</a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Practice Questions</h3>
+                        <p>Test your language comprehension skills with interactive questions</p>
+
+                        <a href="lt-practice">Start Practising</a>
+                    </div>
+
+                </div>
+                <div class="practice-area" id="language-practice">
+
+                        <h2>Language Comprehension Practice</h2>
+                        <p>Test Your understanding with these five questions</p>                
+                        
+
+                    <div class="score-card">
+                        <h3>Your Score</h3>
+                        <p id="language-score">0 / 5</p>
+                    </div>
+
+                    <button id="language-reset-practice">Reset Practice</button>
+
+                        <div class="question-card">
+
+                            <h3>Question 1: Reading Comprehension</h3>
+
+                            <p>Read the passage:</p>
+
+                            <p>Regular reading improves vocabulary, strengthens concentration and develops critical thinking. It also helps individuals understand different perspectives.</p>
+
+                            <p>According to the passage, which of the following is a benefit of regular reading?</p>
+
+                            <label><input type="radio" name="language-answer1" value="Reduced concentration">Reduced concentration</label>
+
+                            <label><input type="radio" name="language-answer1" value="Improved vocabulary">Improved vocabulary</label>
+
+                            <label><input type="radio" name="language-answer1" value="Less critical thinking">Less critical thinking</label>
+                            
+                            <label><input type="radio" name="language-answer1" value="Limited understanding">Limited Understanding</label>
+
+                            <button id="language-check-answer1">Check Answer</button>
+
+                            <p id="language-answer-feedback1"></p>
+
+                        </div>
+
+
+                        <div class="question-card">
+
+                            <h3>Question 2: Synonyms</h3>
+
+                            <p>Choose the word that has the closest meaning to "Abundant".</p>
+
+                            <label><input type="radio" name="language-answer2" value="Scarce">Scarce</label>
+
+                            <label><input type="radio" name="language-answer2" value="Plentiful">Plentiful</label>
+
+                            <label><input type="radio" name="language-answer2" value="Limited">Limited</label>
+                            
+                            <label><input type="radio" name="language-answer2" value="Rare">Rare</label>
+
+                            <button id="language-check-answer2">Check Answer</button>
+
+                            <p id="language-answer-feedback2"></p>
+
+                        </div>
+
+
+                        <div class="question-card">
+
+                            <h3>Question 3: Antonyms</h3>
+
+                            <p>Choose the word opposite in meaning to "Abundant".</p>
+
+                            <label><input type="radio" name="language-answer3" value="Increase">Increase</label>
+
+                            <label><input type="radio" name="language-answer3" value="Enlarge">Enlarge</label>
+
+                            <label><input type="radio" name="language-answer3" value="Contract">Contract</label>
+                            
+                            <label><input type="radio" name="language-answer3" value="Extend">Extend</label>
+
+                            <button id="language-check-answer3">Check Answer</button>
+
+                            <p id="language-answer-feedback3"></p>
+
+                        </div>
+
+
+                        <div class="question-card">
+
+                            <h3>Question 4: Sentence Corrections</h3>
+
+                            <p>Choose the grammatically correct sentence.</p>
+
+                            <label><input type="radio" name="language-answer4" value="She go to college every day.">She go to college every day.</label>
+
+                            <label><input type="radio" name="language-answer4" value="She going to college every day.">She going to college every day.</label>
+
+                            <label><input type="radio" name="language-answer4" value="She goes to college every day.">She goes to college every day.</label>
+                            
+                            <label><input type="radio" name="language-answer4" value="She gone to college every day.">She gone to college every day.</label>
+
+                            <button id="language-check-answer4">Check Answer</button>
+
+                            <p id="language-answer-feedback4"></p>
+
+                        </div>
+
+
+                        <div class="question-card">
+
+                            <h3>Question 5: Idioms and Phrases</h3>
+
+                            <p>What does the idiom "Once in a blue moon" mean?</p>
+
+                            <label><input type="radio" name="language-answer5" value="Every day">Every day</label>
+
+                            <label><input type="radio" name="language-answer5" value="Very frequently">Very frequently</label>
+
+                            <label><input type="radio" name="language-answer5" value="Very rarely">Very rarely</label>
+                            
+                            <label><input type="radio" name="language-answer5" value="At night">At night</label>
+
+                            <button id="language-check-answer5">Check Answer</button>
+
+                            <p id="language-answer-feedback5"></p>
+
+                        </div>
+
+
+                </div>
+
+
+            </section>
+
+            <section id="awareness">
+                <h2>General Awareness</h2>
+                <p>Explore video lectures, study materials and practice questions for General Awareness.</p>
+
+                <div class="resource-container">
+
+                    <div class="resource-card">
+                        <h3>Video Lectures</h3>
+                        <ul class="resource-links">
+                            <li>
+                                <a href="https://www.youtube.com/results?search_query=CMAT+General+Awareness+preparation" target="_blank">CMAT General Awareness Preparation</a>
+                            </li>
+
+                            <li><a href="https://www.youtube.com/results?search_query=Indian+Current+Affairs+for+competitive+exams" target="_blank">Indian Current Affairs</a></li>
+
+                            <li><a href="https://www.youtube.com/results?search_query=Static+GK+for+competitive+exams" target="_blank">Static General Knowledge</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Study Materials</h3>
+                        <ul class="resource-links">
+                            
+                            <li>
+                                <a href="https://www.gktoday.in/" target="_blank">GK Today</a>
+                            </li>
+                            
+                            <li>
+                                <a href="https://www.indiabix.com/general-knowledge/" target="_blank">IndiaBix General Knowledge</a>
+                            </li>
+                            
+                            <li>
+                                <a href="https://www.affairscloud.com/" target="_blank" target="_blank">AffairsCloud Current Affairs</a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Practice Questions</h3>
+                        <p>Test your General Awareness Knowledge with five practice questions.</p>
+
+                        <a href="#ga-practice">Start Practising</a>
+                    </div>
+                </div>
+
+                <div class="practice-area" id="ga-practice">
+
+                    <h2>General Awareness Practice</h2>
+                    <p>Test your understanding with these five questions.</p>
+
+                    <div class="score-card">
+                        <h3>Your Score</h3>
+                        <p id="ga-score">0 / 5</p>
+                    </div>
+
+                    <button id="ga-reset-practice">Reset Practice</button>
+
+                    <div class="question-card">
+
+                        <h3>Question 1: Indian Polity</h3>
+
+                        <p>When was the Constitution of India adopted?</p>
+
+                        <label><input type="radio" name="ga-answer1" value="15 August 1947">15 August 1947</label>
+
+                        <label><input type="radio" name="ga-answer1" value="26 November 1949">26 Novemmber 1949</label>
+
+                        <label><input type="radio" name="ga-answer1" value="26 January 1950">26 January 1950</label>
+
+                        <label><input type="radio" name="ga-answer1" value="2 October 1950">2 October 1950</label>
+
+                        <button id="ga-check-answer1">Check Answer</button>
+
+                        <p id="ga-answer-feedback1"></p>
+                    </div>
+
+
+                    <div class="question-card">
+
+                        <h3>Question 2: Indian Geography</h3>
+
+                        <p>Which is the largest Indian state by area?</p>
+
+                        <label><input type="radio" name="ga-answer2" value="Madhya Pradesh">Madhya Pradesh</label>
+
+                        <label><input type="radio" name="ga-answer2" value="Maharashtra">Maharashtra</label>
+
+                        <label><input type="radio" name="ga-answer2" value="Rajasthan">Rajasthan</label>
+
+                        <label><input type="radio" name="ga-answer2" value="Uttar Pradesh">Uttar Pradesh</label>
+
+                        <button id="ga-check-answer2">Check Answer</button>
+
+                        <p id="ga-answer-feedback2"></p>
+                    </div>
+
+
+                    <div class="question-card">
+
+                        <h3>Question 3: Science</h3>
+
+                        <p>Which gas do plants absorb from the atmosphere during photosynthesis?</p>
+
+                        <label><input type="radio" name="ga-answer3" value="Oxygen">Oxygen</label>
+
+                        <label><input type="radio" name="ga-answer3" value="Nitrogen">Nitrogen</label>
+
+                        <label><input type="radio" name="ga-answer3" value="Carbon Dioxide">Carbon Dioxide</label>
+
+                        <label><input type="radio" name="ga-answer3" value="Hydrogen">Hydrogen</label>
+
+                        <button id="ga-check-answer3">Check Answer</button>
+
+                        <p id="ga-answer-feedback3"></p>
+                    </div>
+
+
+                        <div class="question-card">
+
+                        <h3>Question 4: Indian History</h3>
+
+                        <p>Who was the first President of India?</p>
+
+                        <label><input type="radio" name="ga-answer4" value="Jawaharlal Nehru">Jawaharlal Nehru</label>
+
+                        <label><input type="radio" name="ga-answer4" value="Dr. Rajendra Prasad">Dr. Rajendra Prasad</label>
+
+                        <label><input type="radio" name="ga-answer4" value="Sardar Vallabhbhai Patel">Sardar Vallabhbhai Patel</label>
+
+                        <label><input type="radio" name="ga-answer4" value="Dr. S. Radhakrishnan">Dr. S. Radhakrishnan</label>
+
+                        <button id="ga-check-answer4">Check Answer</button>
+
+                        <p id="ga-answer-feedback4"></p>
+                    </div>
+
+
+                    <div class="question-card">
+
+                        <h3>Question 5: General Knowledge</h3>
+
+                        <p>Which planet is commonly known as the Red Planet?</p>
+
+                        <label><input type="radio" name="ga-answer5" value="Venus">Venus</label>
+
+                        <label><input type="radio" name="ga-answer5" value="Jupiter">Jupiter</label>
+
+                        <label><input type="radio" name="ga-answer5" value="Mars">Mars</label>
+
+                        <label><input type="radio" name="ga-answer5" value="Saturn">Saturn</label>
+
+                        <button id="ga-check-answer5">Check Answer</button>
+
+                        <p id="ga-answer-feedback5"></p>
+                    </div>
+                </div>
+
+            
+            </section>
+
+            <section id="innovation">
+                <h2>Innovation & Entrepreneurship</h2>
+                <p>Explore video lectures, study materials and practice questions for Innovation & Entrepreneurship.</p>
+
+                <div class="resource-container">
+
+                    <div class="resource-card">
+                        <h3>Video Lectures</h3>
+                        <ul class="resource-links">
+                            <li>
+                                <a href="https://www.youtube.com/results?search_query=CMAT+Innovation+and+Entrepreneurship" target="_blank">CMAT Innovation and Entreprenuership</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/results?search_query=Entrepreneurship+fundamentals" target="_blank">Entreprenuership Fundamentals</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.youtube.com/results?search_query=Innovation+and+startup+management" target="_blank">Innovation & Startup Management</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Study Materials</h3>
+                        <ul class="resource-links">
+                            <li>
+                                <a href="https://www.startupindia.gov.in/" target="_blank">Startup India</a>
+                            </li>
+
+                            <li>
+                                <a href="https://aim.gov.in/" target="blank">Atal Innovation Mission</a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.investindia.gov.in/" target="_blank">Invest India</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Practice Questions</h3>
+                        <p>Test your knowledge of innovation and entrepreneurship</p>
+
+                        <a href="#ie-practice">Start Practising</a>
+                    </div>
+
+                    <div class="practice-area" id="ie-practice">
+        <h2>Innovation & Entrepreneurship Practice</h2>
+        <p>Test your understanding with these five questions.</p>
+
+        <div class="score-card">
+            <h3>Your Score</h3>
+            <p id="ie-score">0 / 5</p>
+        </div>
+
+        <button id="ie-reset-practice">Reset Practice</button>
+
+        <!-- Question 1 -->
+        <div class="question-card">
+            <h3>1. What is entrepreneurship?</h3>
+            <label><input type="radio" name="ie-answer1" value="a"> A. Managing only government organisations</label>
+            <label><input type="radio" name="ie-answer1" value="b"> B. Identifying opportunities and creating a business venture</label>
+            <label><input type="radio" name="ie-answer1" value="c"> C. Working only as an employee</label>
+            <label><input type="radio" name="ie-answer1" value="d"> D. Avoiding business risks completely</label>
+            <button id="ie-check-answer1">Check Answer</button>
+            <p id="ie-answer-feedback1"></p>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-card">
+            <h3>2. What is innovation?</h3>
+            <label><input type="radio" name="ie-answer2" value="a"> A. Copying an existing product without changes</label>
+            <label><input type="radio" name="ie-answer2" value="b"> B. Closing an existing business</label>
+            <label><input type="radio" name="ie-answer2" value="c"> C. Introducing or applying new ideas that create value</label>
+            <label><input type="radio" name="ie-answer2" value="d"> D. Avoiding changes in business processes</label>
+            <button id="ie-check-answer2">Check Answer</button>
+            <p id="ie-answer-feedback2"></p>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question-card">
+            <h3>3. What is a startup?</h3>
+            <label><input type="radio" name="ie-answer3" value="a"> A. A newly established business designed to develop a product or service</label>
+            <label><input type="radio" name="ie-answer3" value="b"> B. A business that must be owned by the government</label>
+            <label><input type="radio" name="ie-answer3" value="c"> C. A company that cannot introduce new products</label>
+            <label><input type="radio" name="ie-answer3" value="d"> D. An organisation that does not serve customers</label>
+            <button id="ie-check-answer3">Check Answer</button>
+            <p id="ie-answer-feedback3"></p>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question-card">
+            <h3>4. What is a business model?</h3>
+            <label><input type="radio" name="ie-answer4" value="a"> A. A company's employee attendance record</label>
+            <label><input type="radio" name="ie-answer4" value="b"> B. A list of competitors only</label>
+            <label><input type="radio" name="ie-answer4" value="c"> C. A company's office design</label>
+            <label><input type="radio" name="ie-answer4" value="d"> D. A description of how a business creates, delivers and captures value</label>
+            <button id="ie-check-answer4">Check Answer</button>
+            <p id="ie-answer-feedback4"></p>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question-card">
+            <h3>5. What is the main purpose of Atal Innovation Mission (AIM)?</h3>
+            <label><input type="radio" name="ie-answer5" value="a"> A. To regulate commercial banks</label>
+            <label><input type="radio" name="ie-answer5" value="b"> B. To promote innovation and entrepreneurship in India</label>
+            <label><input type="radio" name="ie-answer5" value="c"> C. To conduct university examinations</label>
+            <label><input type="radio" name="ie-answer5" value="d"> D. To manage state transport services</label>
+            <button id="ie-check-answer5">Check Answer</button>
+            <p id="ie-answer-feedback5"></p>
+        </div>
+        </div>
+
+
+                </div>
+
+
+            </section>
+
+            <section class="resources">
+                <h2>Explore Learning Resources</h2>
+
+            <div class="resource-container">
+                
+                <div class="resource-card">
+                    <h3>Video Lectures</h3>
+                    <p>Find Helpful CMAT preparation playlists.</p>
+                    <a href="#subjects">Explore Subjects</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Study Materials</h3>
+                    <p>Access Notes and downloadable PDFs.</p>
+                    <a href="#subjects">Explore Subjects</a>
+                </div>
+
+                <div class="resource-card">
+                    <h3>Practice Questions</h3>
+                    <p>Improve Your preparation through practice.</p>
+                    <a href="#subjects">Explore Subjects</a>
+                </div>
+            </div>
+            </section>
+        </section>
+        </main>
+
+        <footer>
+            <p>CMAT Prep | Preparing for CMAT 2027</p>
+        </footer>
+        <script src="script.js"></script>
+        </body>
+        </html>
